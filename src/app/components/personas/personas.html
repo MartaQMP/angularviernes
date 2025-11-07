@@ -1,0 +1,20 @@
+<div id="div1">
+    <h1 id="titulo">Personas</h1>
+    <hr />
+    <table class="table table-striped">
+        <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Edad</th>
+        </tr>
+        <tbody>
+            @for(p of personas; track p){
+            <tr>
+                <td>{{ p.Nombre }}</td>
+                <td>{{ p.Edad }}</td>
+                <td>{{ p.Email }}</td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>
