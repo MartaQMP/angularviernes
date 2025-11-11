@@ -1,0 +1,41 @@
+<div id="div1">
+    <h1 id="titulo">Plantilla Funcion Simple</h1>
+
+    <form #form="ngForm">
+        <select class="form-select" name="selectfuncion" #selectfuncion>
+            @for(funcion of funciones; track funcion){
+            <option>{{ funcion }}</option>
+            }
+        </select>
+        <br />
+        <button  (click)="getFuncion()" class="btn btn-outline-secondary">Elegir</button>
+    </form>
+    @if(datos.length!=0){
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Hospital</th>
+                <th>Sala</th>
+                <th>Apellido</th>
+                <th>Funcion</th>
+                <th>Turno</th>
+                <th>Salario</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for(dato of datos; track dato){
+            <tr>
+                <td>{{ dato.idEmpleado }}</td>
+                <td>{{ dato.idHospital }}</td>
+                <td>{{ dato.idSala }}</td>
+                <td>{{ dato.apellido }}</td>
+                <td>{{ dato.funcion }}</td>
+                <td>{{ dato.turno }}</td>
+                <td>{{ dato.salario }}</td>
+            </tr>
+            }
+        </tbody>
+    </table>
+    }
+</div>
