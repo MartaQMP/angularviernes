@@ -21,11 +21,8 @@ export class ServicePersonas {
         return axios.get(environment.urlPersonas + request);
     }
 
-    async getPersonasFetch():Promise<any> {
+    getPersonasFetch(): Promise<any> {
         let request = 'api/personas';
-        return  aw fetch(environment.urlPersonas + request);
-        let data = await response.json;
-        console.log(response);
-        return data;
+        return fetch(environment.urlPersonas + request).then((response) => response.json());
     }
 }

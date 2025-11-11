@@ -16,7 +16,6 @@ export class Personas implements OnInit {
     ngOnInit(): void {
         //NATIVO
         /* this._service.getPersonas().subscribe((response) => {
-            console.log(response);
             this.personas = response;
         }); */
 
@@ -26,6 +25,8 @@ export class Personas implements OnInit {
         }); */
 
         //FETCH
-        this._service.getPersonasFetch()
+        this._service.getPersonasFetch().then((response) => {
+            this.personas = response;
+        });
     }
 }
